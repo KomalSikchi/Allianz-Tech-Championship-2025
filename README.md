@@ -100,4 +100,5 @@ The stack is aligned with enterprise-grade, cloud-native architectures commonly 
 - **Presentation Slides:**  
   👉https://www.canva.com/design/DAG5rUiAzt0/h8jqYRcLgRNEJchhm_WUrg/edit?utm_content=DAG5rUiAzt0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-
+📌 Note: Some files (videos) are large and may not preview directly on GitHub.
+Please use the **Download** option to view them locally.
